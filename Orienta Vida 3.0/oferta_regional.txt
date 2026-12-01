@@ -1,0 +1,48 @@
+# ============================================================================
+# oferta_regional.txt - OrientaVida 3.0
+# Catalogo referencial de programas academicos de la region (Popayan, Cauca).
+# Formato de cada linea:  Institucion | Programa
+# Las lineas que empiezan con # son comentarios.
+# ---------------------------------------------------------------------------
+# IMPORTANTE (docente, OrientaVida 2.0 seccion 4):
+#   - Este catalogo es REFERENCIAL y EDITABLE: se carga desde este archivo
+#     y NO esta escrito dentro del codigo.
+#   - La oferta inicial corresponde a programas de la Universidad del Cauca
+#     utilizados en la version 2.0 del proyecto. Amplie la lista con los
+#     registros vigentes del SNIES (SENA regional Cauca, Fundacion
+#     Universitaria de Popayan, Universidad Autonoma del Cauca, instituciones
+#     de educacion tecnica) siguiendo el mismo formato.
+#   - La comparacion usa palabras significativas (>= 4 letras) de ambas
+#     partes: escriba los programas con su nombre completo.
+# ============================================================================
+Universidad del Cauca | Ingenieria de Sistemas
+Universidad del Cauca | Ingenieria Electronica y de Telecomunicaciones
+Universidad del Cauca | Ingenieria Civil
+Universidad del Cauca | Ingenieria Fisica
+Universidad del Cauca | Matematicas
+Universidad del Cauca | Fisica
+Universidad del Cauca | Quimica
+Universidad del Cauca | Biologia
+Universidad del Cauca | Geografia
+Universidad del Cauca | Medicina
+Universidad del Cauca | Enfermeria
+Universidad del Cauca | Fisioterapia
+Universidad del Cauca | Derecho
+Universidad del Cauca | Psicologia
+Universidad del Cauca | Trabajo Social
+Universidad del Cauca | Ciencia Politica
+Universidad del Cauca | Antropologia
+Universidad del Cauca | Filosofia
+Universidad del Cauca | Administracion de Empresas
+Universidad del Cauca | Contaduria Publica
+Universidad del Cauca | Economia
+Universidad del Cauca | Artes Plasticas
+Universidad del Cauca | Musica
+Universidad del Cauca | Artes Escenicas
+Universidad del Cauca | Comunicacion Social
+Universidad del Cauca | Licenciatura en Espanol y Lenguas Extranjeras
+Universidad del Cauca | Licenciatura en Biologia y Quimica
+Universidad del Cauca | Licenciatura en Matematicas
+Universidad del Cauca | Licenciatura en Fisica
+Universidad del Cauca | Licenciatura en Ciencias Sociales
+Universidad del Cauca | Licenciatura en Educacion Fisica

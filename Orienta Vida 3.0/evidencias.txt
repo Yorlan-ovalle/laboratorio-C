@@ -1,0 +1,139 @@
+# ============================================================================
+# evidencias.txt - OrientaVida 3.0
+# Base de evidencias del proyecto: extracto de la matriz de extraccion de
+# 53 estudios registrada en investigaciones.xlsx (4 estudiantes de la
+# Universidad del Cauca). Cada bloque: ID, DOI, titulo, hallazgo y USO REAL
+# dentro de la aplicacion. Los numeros citados provienen de la matriz.
+# Formato: [E##] abre bloque; claves "DOI:", "Titulo:", "Hallazgo:", "Uso:".
+# ============================================================================
+[E01]
+DOI: 10.64252/vambja45
+Titulo: An AI-Powered Framework for Skill Assessment and Personalized Career Pathway Recommendation in STEM and Coding Courses for High School Students (revision sistematica 2010-2025)
+Hallazgo: el aprendizaje automatico fue la tecnica dominante (50,0%) y los recomendadores hibridos contenido-colaborativo el enfoque mas frecuente (40,0%); la IA explicable aparecio solo en el 10,0% de los estudios; los datos de entrada mas usados fueron rendimiento academico (40%) e intereses personales (25%).
+Uso: el motor de OrientaVida 3.0 es de reglas transparentes y muestra la evidencia de cada puntaje; el perfil usa intereses narrativos declarados por el estudiante.
+
+[E02]
+DOI: 10.3390/merits4040027
+Titulo: Artificial Intelligence and Job Automation: Challenges for Secondary Students' Career Development and Life Planning
+Hallazgo: la automatizacion afecta de forma desproporcionada a jovenes y mujeres; se requieren competencias humanas complementarias y el cruce de aspiraciones con exposicion de tareas.
+Uso: cada carrera del catalogo trae su categoria de exposicion (BAJO/MODERADO/ALTO) con nota etica; se muestra en el informe y en las estadisticas.
+
+[E03]
+DOI: 10.1177/1038416219857567
+Titulo: The effects of career interventions on university students' levels of career decision-making self-efficacy
+Hallazgo: las intervenciones de orientacion aumentan la autoeficacia en la decision de carrera (tamano del efecto g = 1,38 segun la sintesis del grupo).
+Uso: termometro de certeza antes/despues como indicador descriptivo y plan de accion de 14 dias con exploracion real.
+
+[E04]
+DOI: 10.1590/S1413-24782024290049
+Titulo: Affinity between the interests and aptitudes of ethnic communities and the regional offer of higher education (Brasil)
+Hallazgo: comparar los intereses de los estudiantes con la oferta academica regional revela desajustes; en el registro del grupo el promedio fue 0,360 (36% de las opciones con oferta local).
+Uso: modulo de COBERTURA REGIONAL con catalogo editable en datos/oferta_regional.txt; el informe aclara que un porcentaje bajo refleja la oferta, no la capacidad del estudiante.
+
+[E05]
+DOI: 10.1080/03069885.2021.1934398
+Titulo: A comparison between flipped and lecture-based course delivery of a career development programme
+Hallazgo: el diseno de la intervencion (no solo el contenido) influye en el resultado de los programas de desarrollo de carrera.
+Uso: la entrevista combina secciones narrativas, escalas y plan con agenda; el manual recomienda aplicarla en sesion con orientador.
+
+[E06]
+DOI: 10.1080/15283488.2024.2394861
+Titulo: What's Your Vocation? A Meta-Analysis of Interventions Tackling Youth Educational and Professional Indecision
+Hallazgo: los programas de orientacion reducen la indecision juvenil cuando combinan autoconocimiento e informacion ocupacional.
+Uso: entrevista de diseno de vida + perfil RIASEC + recomendaciones explicables como secuencia integrada.
+
+[E07]
+DOI: 10.1007/s10639-018-9735-1
+Titulo: How online career counseling changes career development: a life design paradigm
+Hallazgo: el asesoramiento vocacional digital con paradigma life design es efectivo; supera al presencial en planificacion (MD = 3,35) y actitudes (MD = 7,10) segun la sintesis del grupo.
+Uso: la aplicacion digitaliza la entrevista de construccion de carrera y guarda el portafolio para continuar en proximas sesiones.
+
+[E08]
+DOI: 10.1002/cdq.12268
+Titulo: A Career Construction Course for High School Students: Development and Field Test
+Hallazgo: una intervencion estructurada basada en construccion de carrera mejoro la adaptabilidad medida con CAAS-SF (41,24 a 46,45; d = 0,98 segun la sintesis del grupo).
+Uso: escala breve de adaptabilidad en 4 dimensiones inspiradas en la CAAS (preocupacion, control, curiosidad, confianza), declarada EXPLORATORIA.
+
+[E09]
+DOI: 10.1002/cdq.12289
+Titulo: Career adaptability as a mediator between social capital and career engagement
+Hallazgo: la adaptabilidad de carrera media entre el capital social y el compromiso con la carrera.
+Uso: la escala de adaptabilidad produce 4 dimensiones 0-100 con formula declarada (suma-3)*100/12 y total promediado.
+
+[E10]
+DOI: 10.1002/cdq.12327
+Titulo: Career counselors' experiential reflections on early recollections in career construction counseling
+Hallazgo: los recuerdos tempranos aportan anclaje y cohesion a la construccion de carrera; los orientadores los usan para leer el tema de vida.
+Uso: seccion de recuerdos tempranos (1 a 3) y informe que presenta recuerdos y cualidades de los modelos LADO A LADO para el orientador.
+
+[E11]
+DOI: 10.1590/2175-35392022-235549
+Titulo: Revision sistematica: criterios de calidad en el proyecto de programas de orientacion vocacional
+Hallazgo: los programas de orientacion con mayor calidad declaran supuestos, cuidan etica y consentimiento, y definen objetivos claros.
+Uso: consentimiento informado con texto que describe EXACTAMENTE lo que el programa hace, derecho de supresion funcional y limitaciones declaradas.
+
+[E12]
+DOI: 10.3389/fpsyg.2024.1461503
+Titulo: A systematic review on career interventions for high school students
+Hallazgo: las intervenciones en secundaria mejoran resultados de carrera, pero la evidencia longitudinal es escasa.
+Uso: agenda de seguimiento con fechas reales (dia 14, semana 6, semana 12) y tabla de evolucion por sesion.
+
+[E13]
+DOI: 10.28945/5265
+Titulo: Computer-assisted career guidance tools for students' career path planning: a review on enabling technologies
+Hallazgo: los sistemas computarizados de orientacion facilitan la exploracion, pero requieren transparencia del algoritmo y participacion del orientador.
+Uso: motor de reglas explicable, informe completo y estadisticas grupales para el orientador.
+
+[E14]
+DOI: 10.21142/des-1703-2025-0064
+Titulo: Career choices and gender dynamics: exploring factors associated with the decision to study feminized careers
+Hallazgo: las decisiones de carrera tienen dinamicas de genero que conviene medir y hacer visibles.
+Uso: genero opcional (f/m/x con "prefiero no decir"), participacion por genero en estadisticas grupales y nota de equidad.
+
+[E15]
+DOI: 10.26707/1984-7270/2020v21n204
+Titulo: Sistema informatizado para a escolha profissional em adolescentes do Ensino Medio
+Hallazgo: los sistemas informatizados de eleccion profesional para adolescentes son una linea consolidada en America Latina.
+Uso: precedente directo del proyecto: OrientaVida 3.0 es la evolucion unificada de las versiones del grupo en C.
+
+[E16]
+DOI: 10.5944/educxx1.42209
+Titulo: Career indecision and career indecisiveness in high school and vocational training students: a scoping review
+Hallazgo: conviene distinguir indecision situacional de indecision rasgo; cada una pide apoyos distintos.
+Uso: la conversacion del informe separa exploracion (campos de interes) de confianza (adaptabilidad y termometro).
+
+[E17]
+DOI: 10.54808/CICIC2023.01.154
+Titulo: OrieBot: chatbot para orientacion vocacional
+Hallazgo: los chatbots de orientacion escalan el primer acercamiento y responden dudas frecuentes de estudiantes.
+Uso: OrientaBot de REGLAS (respuestas fijas, sin IA) para dudas sobre el programa y sus conceptos.
+
+[E18]
+DOI: 10.26707/1984-7270/2025v26n0212
+Titulo: Orientacao profissional para quem? Diversidade nas pesquisas e chamado a acao
+Hallazgo: la investigacion vocacional debe mirar diversidad y equidad, no solo promedios.
+Uso: notas de equidad en estadisticas grupales y opciones inclusivas de genero.
+
+[E19]
+DOI: 10.1007/s12144-024-07262-0
+Titulo: Preliminary development of a professional interest scale for high school students
+Hallazgo: las escalas de intereses para secundaria se construyen y validan por etapas; la version preliminar declara sus limites.
+Uso: el perfil RIASEC de esta aplicacion se declara exploratorio y orientado a evidencia mostrada, no a diagnostico.
+
+[E20]
+DOI: 10.1007/978-3-031-49425-3_12
+Titulo: Why Career Orientation is Often Difficult and How Digital Platforms Can Support Young People in This Process
+Hallazgo: la orientacion es dificil por falta de autoconocimiento e informacion; las plataformas digitales ayudan estructurando ambos.
+Uso: menu con pasos claros, explicaciones en pantalla, manual de usuario y evidencia visible en cada resultado.
+
+[E21]
+DOI: 10.1145/3771792.3773891
+Titulo: Integrating Generative AI with Human-Centered Pedagogy: An Innovative Path for Vocational Education
+Hallazgo: el retroalimentacion inmediata fue calificada como eficaz por el 70,8% de estudiantes de formacion tecnica segun la sintesis del grupo.
+Uso: resultados y plan de accion se muestran inmediatamente al terminar la entrevista.
+
+[E22]
+DOI: 10.1002/cdq.12338
+Titulo: School counseling practices related to postsecondary STEM participation
+Hallazgo: los orientadores necesitan materiales psicoeducativos listos para apoyar la exploracion de carreras.
+Uso: este archivo, el README.md y el manual de usuario entregan materiales explicativos para el orientador.
